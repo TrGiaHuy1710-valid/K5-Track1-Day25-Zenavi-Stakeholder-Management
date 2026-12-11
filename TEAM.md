@@ -20,10 +20,17 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | ChatGPT/Codex | Đọc rubric, đề xuất cấu trúc phân công tuần tự và hỗ trợ rà checklist | Trịnh Gia Huy đối chiếu nội dung với README, RUBRIC và các mẫu báo cáo; nhóm phải tự xác nhận stakeholder, số liệu và quyết định trước khi chốt |
+| Codex · CP1 | Soạn bản đồ 7 vai trò cho Zenavi, chiến lược tiếp cận và bản PDF một trang | Codex đối chiếu với README và CP1.1–CP1.5 trong RUBRIC, kiểm tra định dạng và liên kết; các đánh giá chưa có bằng chứng được ghi là giả định. Nhóm cần xác minh với stakeholder và Huy nghiệm thu trước khi chốt. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.
+
+### VuDucAnh-2A202603714
+
+- Phần phụ trách được Codex hỗ trợ soạn: CP1, ma trận ảnh hưởng–quan tâm cho 7 vai trò, ứng viên Champion, người thận trọng và chiến lược tiếp cận.
+- Bằng chứng sản phẩm: [bản Markdown](report/team/01-stakeholder.md) và [bản PDF một trang](report/team/01-stakeholder.pdf).
+- Cách áp dụng vào dự án: dùng quyền duyệt, quyền dữ liệu và khả năng quyết định dùng bản nháp để đánh giá ảnh hưởng; dùng tác động công việc để đánh giá quan tâm. Các nhận định cần xác minh theo kế hoạch D0; chưa ghi nhận phỏng vấn hay nghiệm thu của nhóm.
 
 ### HoVaTenKhongDau-MSSV
 

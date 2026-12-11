@@ -56,13 +56,15 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 **Phụ thuộc:** Chặng 0  
 **Bàn giao cho:** Nguyễn Thành Tâm
 
-- [ ] Liệt kê tối thiểu 6 stakeholder, bao phủ người quyết định, người dùng, nguồn dữ liệu, người bị ảnh hưởng và kỹ thuật/bảo mật.
-- [ ] Điền đủ bốn ô ma trận theo đúng hai trục ảnh hưởng và quan tâm.
-- [ ] Ghi thái độ, được/mất cho từng stakeholder chính.
-- [ ] Chọn rõ Top 2 Champion và Top 2 người thận trọng hoặc Blocker (nếu xác định được).
-- [ ] Với người ưu tiên, ghi mối lo, hành động cụ thể và thời điểm.
-- [ ] Dùng giả định có ghi chú nếu chưa có số liệu; không để lại `[điền]`.
-- [ ] Ghi bằng chứng bàn giao: tên file, commit hoặc link ảnh (nếu có).
+- [x] Liệt kê tối thiểu 6 stakeholder, bao phủ người quyết định, người dùng, nguồn dữ liệu, người bị ảnh hưởng và kỹ thuật/bảo mật.
+- [x] Điền đủ bốn ô ma trận theo đúng hai trục ảnh hưởng và quan tâm.
+- [x] Ghi thái độ, được/mất cho từng stakeholder chính.
+- [x] Chọn rõ Top 2 Champion và Top 2 người thận trọng hoặc Blocker (nếu xác định được); bản CP1 ghi rõ ứng viên/giả định cần xác minh.
+- [x] Với người ưu tiên, ghi mối lo, hành động cụ thể và thời điểm.
+- [x] Dùng giả định có ghi chú nếu chưa có số liệu; không để lại `[điền]`.
+- [x] Ghi bằng chứng bàn giao: [bản Markdown](report/team/01-stakeholder.md), [PDF một trang](report/team/01-stakeholder.pdf); khai báo AI trong `TEAM.md`.
+
+**Bàn giao sản phẩm CP1:** Đã soạn nội dung với Codex theo CP1.1–CP1.5, có 7 vai trò và kế hoạch xác minh D0. Chờ Huy đọc và nghiệm thu; chưa có xác nhận thái độ/quyền từ stakeholder. Gợi ý cho Tâm chuẩn bị CP2 sau khi Huy chốt: pitch cho chủ nhà xe (S1), tham vấn vận hành, nhân viên duyệt và IT (S2–S4). Các ô nghiệm thu dưới đây dành cho Huy xác nhận.
 
 **Điều kiện nghiệm thu CP1 của Huy:**
 
