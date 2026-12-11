@@ -81,14 +81,16 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 **Phụ thuộc:** CP1 đã được Huy chốt  
 **Bàn giao cho:** Trịnh Gia Huy
 
-- [ ] Chọn một stakeholder chính từ CP1 và nêu mối lo cụ thể gắn với tác động.
-- [ ] Viết pitch theo thứ tự: kết luận/đề xuất → lý do → bằng chứng hoặc cách đo → việc cần quyết định.
-- [ ] Giữ pitch chính tối đa nửa trang.
-- [ ] Ghi ít nhất một phản biện sát mối lo và câu trả lời có hành động/bằng chứng.
-- [ ] Điền RACI 5–6 dòng; mỗi dòng đúng một `A`, ít nhất một `R`, AI không là `A`.
-- [ ] Có dòng **Tạm dừng hệ thống** và dòng **Xin quyết định dùng chính thức**.
-- [ ] Phân biệt rõ `C` (tham vấn trước) và `I` (thông báo sau).
-- [ ] Ghi bằng chứng bàn giao: tên file, commit hoặc link nguồn.
+- [x] Chọn một stakeholder chính từ CP1 và nêu mối lo cụ thể gắn với tác động.
+- [x] Viết pitch theo thứ tự: kết luận/đề xuất → lý do → bằng chứng hoặc cách đo → việc cần quyết định.
+- [x] Giữ pitch chính tối đa nửa trang.
+- [x] Ghi ít nhất một phản biện sát mối lo và câu trả lời có hành động/bằng chứng.
+- [x] Điền RACI 5–6 dòng; mỗi dòng đúng một `A`, ít nhất một `R`, AI không là `A`.
+- [x] Có dòng **Tạm dừng hệ thống** và dòng **Xin quyết định dùng chính thức**.
+- [x] Phân biệt rõ `C` (tham vấn trước) và `I` (thông báo sau).
+- [x] Ghi bằng chứng bàn giao: [Bài 2 · Pitch và RACI](report/team/02-pitch-raci.md), [Nháp pitch cá nhân](report/working/02-pitch-ca-nhan.md); đã khai báo AI và đóng góp trong `TEAM.md`.
+
+**Bàn giao sản phẩm CP2:** Đã hoàn thiện pitch cho **S1 (Chủ nhà xe)** dựa trên CP1, bổ sung phản biện giờ cao điểm, bảng RACI 5 dòng (có 2 dòng bắt buộc, giữ `R/A` việc nội bộ trong team và `A` quyết định dùng chính thức cho S1 cần xác nhận tại D0) cùng nháp pitch 3 câu cho S4. Chờ Trịnh Gia Huy nghiệm thu CP1 & CP2 trước khi chốt sang CP3.
 
 **Điều kiện nghiệm thu CP2 của Huy:**
 
