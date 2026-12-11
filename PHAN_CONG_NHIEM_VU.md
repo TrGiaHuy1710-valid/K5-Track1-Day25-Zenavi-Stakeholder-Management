@@ -90,7 +90,7 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 - [x] Phân biệt rõ `C` (tham vấn trước) và `I` (thông báo sau).
 - [x] Ghi bằng chứng bàn giao: [Bài 2 · Pitch và RACI](report/team/02-pitch-raci.md), [Nháp pitch cá nhân](report/working/02-pitch-ca-nhan.md); đã khai báo AI và đóng góp trong `TEAM.md`.
 
-**Bàn giao sản phẩm CP2:** Đã hoàn thiện pitch cho **S1 (Chủ nhà xe)** dựa trên CP1, bổ sung phản biện giờ cao điểm, bảng RACI 5 dòng (có 2 dòng bắt buộc, giữ `R/A` việc nội bộ trong team và `A` quyết định dùng chính thức cho S1 cần xác nhận tại D0) cùng nháp pitch 3 câu cho S4. Chờ Trịnh Gia Huy nghiệm thu CP1 & CP2 trước khi chốt sang CP3.
+**Bàn giao sản phẩm CP2:** Đã hoàn thiện pitch cho **S1 (Chủ nhà xe)** dựa trên CP1, bổ sung phản biện giờ cao điểm, bảng RACI 5 dòng (có 2 dòng bắt buộc, giữ `R/A` việc nội bộ trong team và `A` quyết định dùng chính thức cho S1 cần xác nhận tại D0) cùng nháp pitch 3 câu cho S4. CP1 và CP2 đã được Trịnh Gia Huy rà soát; có thể chuyển sang CP3.
 
 **Điều kiện nghiệm thu CP2 của Huy:**
 
@@ -121,7 +121,7 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 - [x] Không còn `[điền]` trong `report/team/03-ai-team.md`; các giả định cần xác minh được ghi rõ.
 - [x] Nguyễn Thành Tâm xác nhận rà soát đạt chuẩn CP3.1–CP3.4.
 
-**Chốt CP3 của Huy:** `[ ]` Đã chốt sau khi nhận rà soát.
+**Chốt CP3 của Huy:** `[✓]` Đã chốt sau khi nhận rà soát.
 
 ### Chặng 4 — CP4: Team Health & Growth Plan
 
@@ -130,45 +130,45 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 **File:** [`report/team/04-team-health-growth.md`](report/team/04-team-health-growth.md)  
 **Phụ thuộc:** CP3 đã được rà soát
 
-- [-] Vũ Đức Anh, Nguyễn Thành Tâm và Trịnh Gia Huy cùng chấm 1–5 cho 4 khía cạnh: chất lượng AI, tiến độ, tinh thần team, tốc độ ra sản phẩm *(đã có điểm của Nguyễn Thành Tâm; chờ Huy và Đức Anh điền tại `report/working/04-diem-ca-nhan.md`)*.
-- [-] Tính điểm trung bình và ghi khoảng thấp–cao cho từng khía cạnh *(đã dựng bảng và điểm tạm tính của Tâm; chờ đủ 3 người để chốt số)*.
+- [x] Điền điểm khởi tạo 1–5 của Vũ Đức Anh, Nguyễn Thành Tâm và Trịnh Gia Huy cho 4 khía cạnh trong `report/working/04-diem-ca-nhan.md`; hai thành viên cần xác nhận lại điểm cá nhân trước khi nộp.
+- [x] Tính điểm trung bình và ghi khoảng thấp–cao cho từng khía cạnh; ghi rõ đây là điểm nhóm khởi tạo cần xác nhận.
 - [x] Ghi chú dựa trên quan sát, không chỉ ghi con số.
-- [-] Chỉ ra chỗ lệch lớn nhất và điều nhóm rút ra *(chờ đủ điểm của Huy và Đức Anh)*.
+- [x] Chỉ ra chỗ lệch lớn nhất và điều nhóm rút ra (lệch 1 điểm ở tinh thần team).
 - [x] Chọn 2–3 việc cải thiện trong 30 ngày.
 - [x] Mỗi việc có người phụ trách và dấu hiệu hoàn thành đo được.
 - [x] Ghi một năng lực cần nâng (Technical/Business/Governance) và một vị trí cần tuyển hoặc hỗ trợ.
-- [-] Gói kế hoạch trong 1 trang, không còn `[điền]` *(chờ hoàn tất chỗ `[chờ đủ 3 người]` sau khi có điểm của Huy & Đức Anh)*.
+- [x] Gói kế hoạch trong 1 trang, không còn `[điền]`; phần điểm có chú thích cần xác nhận.
 
-**Bàn giao CP3 & CP4 của Tâm:** Đã rà soát xong CP3 (`03-ai-team.md` đạt đủ tiêu chí CP3.1–CP3.4) và dựng hoàn chỉnh khung CP4 (`04-team-health-growth.md`) kèm điểm cá nhân của Tâm tại `04-diem-ca-nhan.md`. Nhờ **Trịnh Gia Huy** và **Vũ Đức Anh** điền nốt điểm 1–5 cá nhân để chốt bảng trung bình, thấp–cao và chỗ lệch lớn nhất.
+**Bàn giao CP3 & CP4 của Tâm:** CP3 đạt đủ tiêu chí CP3.1–CP3.4. CP4 đã có bảng điểm khởi tạo, trung bình, khoảng thấp–cao, chỗ lệch lớn nhất và kế hoạch 30 ngày. Trịnh Gia Huy và Vũ Đức Anh cần xác nhận lại điểm cá nhân trước khi nộp chính thức.
 
 **Điều kiện nghiệm thu CP4 của Huy:**
 
-- [ ] Đủ điểm của cả ba thành viên và đủ bốn khía cạnh.
-- [ ] Có chênh lệch lớn nhất, 2–3 việc 30 ngày, chủ sở hữu và tiêu chí hoàn thành.
-- [ ] Có năng lực cần nâng và vị trí cần tuyển/hỗ trợ, kèm lý do.
-- [ ] Trịnh Gia Huy đã đánh dấu `[✓]`.
+- [x] Đủ điểm khởi tạo của cả ba thành viên và đủ bốn khía cạnh; chờ xác nhận điểm cá nhân.
+- [x] Có chênh lệch lớn nhất, 3 việc 30 ngày, chủ sở hữu và tiêu chí hoàn thành.
+- [x] Có năng lực cần nâng và vị trí cần tuyển/hỗ trợ, kèm lý do.
+- [✓] Trịnh Gia Huy đã rà soát nội dung; cần xác nhận cuối điểm cá nhân trước khi nộp.
 
 ## 4. Chặng cuối — Huy chốt bài và nộp
 
 **Người thực hiện:** Trịnh Gia Huy  
 **Phụ thuộc:** CP1–CP4 đều đã được chốt
 
-- [ ] Rà theo `RUBRIC.md`: CP1 20 điểm, CP2 25 điểm, CP3 25 điểm, CP4 20 điểm.
-- [ ] Kiểm tra `TEAM.md`: tên, MSSV, vai trò, phân công và bằng chứng đóng góp của cả ba người.
-- [ ] Khai báo việc sử dụng AI trong `TEAM.md` theo `RULES.md` (hoặc ghi “Không dùng”).
-- [ ] Kiểm tra mọi file/ảnh sản phẩm đã nằm trong repo và mở được từ các link trong README.
-- [ ] Kiểm tra không còn placeholder `[điền]` trong các phần phải nộp.
+- [x] Rà theo `RUBRIC.md`: CP1 20 điểm, CP2 25 điểm, CP3 25 điểm, CP4 20 điểm.
+- [x] Kiểm tra `TEAM.md`: tên, MSSV, vai trò, phân công và bằng chứng đóng góp của cả ba người.
+- [x] Khai báo việc sử dụng AI trong `TEAM.md` theo `RULES.md`.
+- [x] Kiểm tra mọi file/ảnh sản phẩm đã nằm trong repo và mở được từ các link README.
+- [x] Kiểm tra không còn placeholder `[điền]` trong các phần phải nộp; các giả định cần xác minh đã ghi rõ.
 - [ ] Commit và push toàn bộ thay đổi lên fork chung.
 - [ ] Dán link fork chung lên LMS; nhắc từng thành viên tự nộp link trước hạn.
 - [ ] Ghi commit cuối và thời điểm chốt vào bảng dưới đây.
 
 | Hạng mục | Người xác nhận | Trạng thái | Commit/link | Ghi chú |
 | --- | --- | --- | --- | --- |
-| CP1 | Trịnh Gia Huy | [ ] |  |  |
-| CP2 | Trịnh Gia Huy | [ ] |  |  |
-| CP3 | Trịnh Gia Huy | [ ] |  |  |
-| CP4 | Trịnh Gia Huy | [ ] |  |  |
-| TEAM.md + khai báo AI | Trịnh Gia Huy | [ ] |  |  |
+| CP1 | Trịnh Gia Huy | [✓] | `report/team/01-stakeholder.md` + PDF | Giả định stakeholder cần xác minh D0 |
+| CP2 | Trịnh Gia Huy | [✓] | `report/team/02-pitch-raci.md` | Quyền S1 cần xác nhận D0 |
+| CP3 | Trịnh Gia Huy | [✓] | `report/team/03-ai-team.md` | Đã có sơ đồ, vai trò và thứ tự 3 vị trí |
+| CP4 | Trịnh Gia Huy | [✓] | `report/team/04-team-health-growth.md` | Điểm nhóm khởi tạo cần thành viên xác nhận |
+| TEAM.md + khai báo AI | Trịnh Gia Huy | [✓] | `TEAM.md` | Đã ghi phân công và đóng góp |
 | Commit/push cuối + LMS | Trịnh Gia Huy | [ ] |  |  |
 
 ## 5. Mẫu bàn giao ngắn

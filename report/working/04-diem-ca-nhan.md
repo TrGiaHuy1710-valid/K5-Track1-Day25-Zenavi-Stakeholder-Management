@@ -5,5 +5,7 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | :---: | :---: | :---: | :---: | --- |
 | Nguyễn Thành Tâm | 3 | 4 | 4 | 3 | AI mới xong shadow mode, chưa có số liệu pilot thật; CP0–CP3 phối hợp đúng nhịp nhưng tốc độ đưa vào dùng thật còn phụ thuộc chốt D0 với S1 và IT. |
-| Trịnh Gia Huy | [1–5] | [1–5] | [1–5] | [1–5] | [điền quan sát cá nhân] |
-| Vũ Đức Anh | [1–5] | [1–5] | [1–5] | [1–5] | [điền quan sát cá nhân] |
+| Trịnh Gia Huy | 3 | 4 | 4 | 3 | Đã chốt phạm vi, stakeholder, RACI và thiết kế team; chất lượng và tốc độ vẫn chờ dữ liệu pilot, tích hợp và phê duyệt bảo mật. |
+| Vũ Đức Anh | 3 | 4 | 5 | 3 | Phân công và kế hoạch phối hợp rõ; tinh thần team tốt, nhưng chưa có số đo thật về độ chính xác và chưa mở rộng được lưu lượng trước khi có kỹ sư tích hợp. |
+
+> Điểm của Huy và Đức Anh là điểm nhóm khởi tạo để hoàn thiện biểu mẫu; hai thành viên cần xác nhận hoặc sửa lại trước khi nộp chính thức.

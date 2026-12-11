@@ -1,9 +1,9 @@
 # Thông tin nhóm
 
 - Tên nhóm Zenavi
-- Trưởng nhóm và tài khoản GitHub: Trịnh Gia Huy · 2A202603924 (tài khoản/link GitHub sẽ bổ sung khi có fork chung)
+- Trưởng nhóm và tài khoản GitHub: Trịnh Gia Huy · 2A202603924 · [TrGiaHuy1710-valid](https://github.com/TrGiaHuy1710-valid)
 - Tên dự án, mô tả ngắn và giai đoạn hiện tại: Trợ lý Zalo cho nhà xe đọc tin nhắn đặt vé/hỏi lịch, trích xuất 8 trường dữ liệu và tạo phản hồi để nhân viên xác nhận; giai đoạn thử nghiệm nhỏ có người duyệt.
-- Link repo chung của nhóm [điền]
+- Link repo chung của nhóm: [K5-Track1-Day25-Zenavi-Stakeholder-Management](https://github.com/TrGiaHuy1710-valid/K5-Track1-Day25-Zenavi-Stakeholder-Management)
 
 ## Thành viên
 
@@ -26,6 +26,12 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.
+
+### TrinhGiaHuy-2A202603924
+
+- Công việc đã làm và phần bài phụ trách: Chốt phạm vi dự án và quy trình làm tuần tự; nghiệm thu CP1 (bản đồ stakeholder và chiến lược), CP2 (pitch/RACI), hoàn thiện CP3 (kiến trúc team, sơ đồ vai trò và thứ tự bổ sung nhân sự), tổng hợp CP4 (Team Health & Growth Plan), rà checklist và chuẩn bị nộp bài.
+- Bằng chứng đóng góp: [Phân công tuần tự](PHAN_CONG_NHIEM_VU.md), [Bài 3 · Thiết kế AI team](report/team/03-ai-team.md), [Bài 4 · Team Health & Growth Plan](report/team/04-team-health-growth.md), [TEAM.md](TEAM.md), cùng các mục nghiệm thu CP1–CP4 trong file phân công.
+- Điều đã học hoặc cách áp dụng vào dự án: Biết tách quyền quyết định của chủ nhà xe khỏi trách nhiệm thực thi của team; thiết kế stream-aligned team quanh luồng tin nhắn Zalo; dùng tiêu chí dừng, human-in-the-loop và số đo pilot để tránh mở rộng AI khi chưa có bằng chứng.
 
 ### VuDucAnh-2A202603714
 
