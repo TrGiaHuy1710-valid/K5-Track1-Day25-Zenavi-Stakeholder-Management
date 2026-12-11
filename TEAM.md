@@ -9,8 +9,9 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Trịnh Gia Huy | 2A202603924 | Trưởng nhóm | [điền] |
+| 2 | Vũ Đức Anh | 2A202603714 | Thành viên | [điền] |
+| 3 | Nguyễn Thành Tâm | 2A202603933 | Thành viên | [điền] |
 
 ## Sử dụng AI
 
