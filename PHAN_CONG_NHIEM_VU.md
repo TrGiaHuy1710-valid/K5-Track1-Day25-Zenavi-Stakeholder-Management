@@ -68,11 +68,11 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 
 **Điều kiện nghiệm thu CP1 của Huy:**
 
-- [ ] Có đủ 6 stakeholder và bốn ô ma trận.
-- [ ] Cách xếp hạng nhất quán với ảnh hưởng/quan tâm.
-- [ ] Có nhãn Champion và thận trọng/Blocker.
-- [ ] Mỗi người ưu tiên có mối lo + hành động + thời điểm.
-- [ ] Trịnh Gia Huy đã đọc và đánh dấu `[✓]`.
+- [✓] Có đủ 6 stakeholder và bốn ô ma trận.
+- [✓] Cách xếp hạng nhất quán với ảnh hưởng/quan tâm.
+- [✓] Có nhãn Champion và thận trọng/Blocker.
+- [✓] Mỗi người ưu tiên có mối lo + hành động + thời điểm.
+- [✓] Trịnh Gia Huy đã đọc và đánh dấu `[✓]`; các nhãn Champion/attitude vẫn là giả định cần xác minh D0.
 
 ### Chặng 2 — CP2: Pitch kết luận trước và RACI
 
@@ -94,10 +94,10 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 
 **Điều kiện nghiệm thu CP2 của Huy:**
 
-- [ ] Pitch bắt đầu bằng đề xuất và xác định đúng người có quyền quyết định.
-- [ ] Bằng chứng có nguồn hoặc kế hoạch đo kiểm chứng được.
-- [ ] RACI có 5–6 dòng, hai dòng bắt buộc và không có dòng sai số lượng `A`.
-- [ ] Trịnh Gia Huy đã đọc, yêu cầu sửa nếu cần và đánh dấu `[✓]`.
+- [✓] Pitch bắt đầu bằng đề xuất và xác định đúng người có quyền quyết định.
+- [✓] Bằng chứng có kế hoạch đo D1–D7 và nguồn log/ghi nhận cuối ca.
+- [✓] RACI có 5 dòng, hai dòng bắt buộc và mỗi dòng đúng một `A`, ít nhất một `R`.
+- [✓] Trịnh Gia Huy đã đọc; quyền S1 là giả định cần xác nhận tại D0.
 
 ### Chặng 3 — CP3: Thiết kế AI team
 
@@ -106,13 +106,13 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 **Phụ thuộc:** CP2 đã được Huy chốt  
 **Bàn giao cho:** Nguyễn Thành Tâm rà soát
 
-- [ ] Chọn kiến trúc tập trung, nhúng hoặc kết hợp; giải thích theo giai đoạn dự án.
-- [ ] Ghi rõ nhu cầu phối hợp, lợi ích và hạn chế cần quản lý.
-- [ ] Vẽ sơ đồ thể hiện vai trò và quan hệ; phân biệt vai trò hiện có/còn thiếu.
-- [ ] Nêu nhu cầu vai trò hiện tại và trong 6 tháng tới.
-- [ ] Chọn đúng loại team theo Team Topologies và mục tiêu team sở hữu.
-- [ ] Xếp thứ tự 3 vị trí cần bổ sung; mỗi vị trí có cách bổ sung và lý do.
-- [ ] Giữ sản phẩm gói trong 1 trang hoặc 1 slide theo yêu cầu.
+- [x] Chọn kiến trúc tập trung, nhúng hoặc kết hợp; giải thích theo giai đoạn dự án.
+- [x] Ghi rõ nhu cầu phối hợp, lợi ích và hạn chế cần quản lý.
+- [x] Vẽ sơ đồ thể hiện vai trò và quan hệ; phân biệt vai trò hiện có/còn thiếu.
+- [x] Nêu nhu cầu vai trò hiện tại và trong 6 tháng tới.
+- [x] Chọn đúng loại team theo Team Topologies và mục tiêu team sở hữu.
+- [x] Xếp thứ tự 3 vị trí cần bổ sung; mỗi vị trí có cách bổ sung và lý do.
+- [x] Giữ sản phẩm gói trong 1 trang Markdown theo yêu cầu.
 
 **Rà soát của Nguyễn Thành Tâm:**
 
