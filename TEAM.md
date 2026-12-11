@@ -21,7 +21,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | --- | --- | --- |
 | ChatGPT/Codex | Đọc rubric, đề xuất cấu trúc phân công tuần tự và hỗ trợ rà checklist | Trịnh Gia Huy đối chiếu nội dung với README, RUBRIC và các mẫu báo cáo; nhóm phải tự xác nhận stakeholder, số liệu và quyết định trước khi chốt |
 | Codex · CP1 | Soạn bản đồ 7 vai trò cho Zenavi, chiến lược tiếp cận và bản PDF một trang | Codex đối chiếu với README và CP1.1–CP1.5 trong RUBRIC, kiểm tra định dạng và liên kết; các đánh giá chưa có bằng chứng được ghi là giả định. Nhóm cần xác minh với stakeholder và Huy nghiệm thu trước khi chốt. |
-| Antigravity (Gemini) · CP2 | Soạn pitch kết luận trước cho S1, phản biện, bảng RACI 5 dòng và nháp pitch cá nhân cho S4 | Nguyễn Thành Tâm đối chiếu với CP1, README và tiêu chí CP2.1–CP2.5 trong RUBRIC; đảm bảo không bịa số liệu, phân biệt rõ giả định cần đo từ D1–D7 và chờ Huy nghiệm thu. |
+| Antigravity (Gemini) · CP2–CP4 | Soạn CP2 (pitch S1, phản biện, RACI 5 dòng, pitch cá nhân S4), rà soát CP3 và dựng khung CP4 + điểm cá nhân Tâm | Nguyễn Thành Tâm đối chiếu với CP1–CP3, README và RUBRIC; tham chiếu dữ liệu từ thành viên nhóm và để trống rõ phần điểm chờ Huy và Đức Anh điền để chốt số cuối. |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -35,6 +35,6 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### NguyenThanhTam-2A202603933
 
-- Công việc đã làm và phần bài phụ trách: Hoàn thành phần CP2 (Pitch kết luận trước cho S1 Chủ nhà xe, phản biện, bảng RACI 5 dòng) và nháp pitch cá nhân 3 câu cho S4 Phụ trách IT/bảo mật; cập nhật tiến độ CP2 trong `PHAN_CONG_NHIEM_VU.md`.
-- Bằng chứng đóng góp: [Bài 2 · Pitch và RACI](report/team/02-pitch-raci.md), [Nháp pitch cá nhân](report/working/02-pitch-ca-nhan.md) và mục Chặng 2 trong [PHAN_CONG_NHIEM_VU.md](PHAN_CONG_NHIEM_VU.md).
-- Điều đã học hoặc cách áp dụng vào dự án: Tách bạch rõ phần việc nội bộ của nhóm (R/A thuộc thành viên Zenavi) với quyết định dùng chính thức thuộc thẩm quyền S1 Chủ nhà xe, đồng thời khóa cơ chế human-in-the-loop và ngưỡng tạm dừng hệ thống để giảm rủi ro uy tín khi pilot.
+- Công việc đã làm và phần bài phụ trách: Hoàn thành CP2 (Pitch kết luận trước cho S1 Chủ nhà xe, phản biện, bảng RACI 5 dòng, nháp pitch cá nhân S4), rà soát CP3 (`03-ai-team.md`) và tổng hợp khung CP4 (`04-team-health-growth.md`) kèm điểm cá nhân tại `04-diem-ca-nhan.md`.
+- Bằng chứng đóng góp: [Bài 2 · Pitch và RACI](report/team/02-pitch-raci.md), [Nháp pitch cá nhân](report/working/02-pitch-ca-nhan.md), [Bài 4 · Team Health & Growth Plan](report/team/04-team-health-growth.md), [Nháp điểm cá nhân](report/working/04-diem-ca-nhan.md) và mục Chặng 2–4 trong [PHAN_CONG_NHIEM_VU.md](PHAN_CONG_NHIEM_VU.md).
+- Điều đã học hoặc cách áp dụng vào dự án: Tách bạch rõ phần việc nội bộ của nhóm với quyết định thuộc thẩm quyền S1 Chủ nhà xe; liên kết trực tiếp điểm nghẽn từ CP3 (thiếu kỹ sư tích hợp Zalo) vào kế hoạch hành động 30 ngày và lộ trình nâng năng lực Business (L1 → L2) ở CP4.

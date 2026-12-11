@@ -116,10 +116,10 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 
 **Rà soát của Nguyễn Thành Tâm:**
 
-- [ ] Sơ đồ và bảng tuyển khớp với giai đoạn dự án.
-- [ ] Mỗi vị trí có đúng thứ tự, cách có và lý do.
-- [ ] Không còn `[điền]`; phản hồi đã được Huy xử lý.
-- [ ] Nguyễn Thành Tâm xác nhận rà soát.
+- [x] Sơ đồ và bảng tuyển khớp với giai đoạn dự án (pilot có người duyệt sau shadow mode, mô hình tập trung + stream-aligned).
+- [x] Mỗi vị trí có đúng thứ tự, cách có (hợp tác / thuê ngoài / hợp tác) và lý do gắn với điểm nghẽn pilot.
+- [x] Không còn `[điền]` trong `report/team/03-ai-team.md`; các giả định cần xác minh được ghi rõ.
+- [x] Nguyễn Thành Tâm xác nhận rà soát đạt chuẩn CP3.1–CP3.4.
 
 **Chốt CP3 của Huy:** `[ ]` Đã chốt sau khi nhận rà soát.
 
@@ -130,14 +130,16 @@ Không đánh dấu `[✓]` nếu còn `[điền]`, thiếu bằng chứng hoặ
 **File:** [`report/team/04-team-health-growth.md`](report/team/04-team-health-growth.md)  
 **Phụ thuộc:** CP3 đã được rà soát
 
-- [ ] Vũ Đức Anh, Nguyễn Thành Tâm và Trịnh Gia Huy cùng chấm 1–5 cho 4 khía cạnh: chất lượng AI, tiến độ, tinh thần team, tốc độ ra sản phẩm.
-- [ ] Tính điểm trung bình và ghi khoảng thấp–cao cho từng khía cạnh.
-- [ ] Ghi chú dựa trên quan sát, không chỉ ghi con số.
-- [ ] Chỉ ra chỗ lệch lớn nhất và điều nhóm rút ra.
-- [ ] Chọn 2–3 việc cải thiện trong 30 ngày.
-- [ ] Mỗi việc có người phụ trách và dấu hiệu hoàn thành đo được.
-- [ ] Ghi một năng lực cần nâng (Technical/Business/Governance) và một vị trí cần tuyển hoặc hỗ trợ.
-- [ ] Gói kế hoạch trong 1 trang, không còn `[điền]`.
+- [-] Vũ Đức Anh, Nguyễn Thành Tâm và Trịnh Gia Huy cùng chấm 1–5 cho 4 khía cạnh: chất lượng AI, tiến độ, tinh thần team, tốc độ ra sản phẩm *(đã có điểm của Nguyễn Thành Tâm; chờ Huy và Đức Anh điền tại `report/working/04-diem-ca-nhan.md`)*.
+- [-] Tính điểm trung bình và ghi khoảng thấp–cao cho từng khía cạnh *(đã dựng bảng và điểm tạm tính của Tâm; chờ đủ 3 người để chốt số)*.
+- [x] Ghi chú dựa trên quan sát, không chỉ ghi con số.
+- [-] Chỉ ra chỗ lệch lớn nhất và điều nhóm rút ra *(chờ đủ điểm của Huy và Đức Anh)*.
+- [x] Chọn 2–3 việc cải thiện trong 30 ngày.
+- [x] Mỗi việc có người phụ trách và dấu hiệu hoàn thành đo được.
+- [x] Ghi một năng lực cần nâng (Technical/Business/Governance) và một vị trí cần tuyển hoặc hỗ trợ.
+- [-] Gói kế hoạch trong 1 trang, không còn `[điền]` *(chờ hoàn tất chỗ `[chờ đủ 3 người]` sau khi có điểm của Huy & Đức Anh)*.
+
+**Bàn giao CP3 & CP4 của Tâm:** Đã rà soát xong CP3 (`03-ai-team.md` đạt đủ tiêu chí CP3.1–CP3.4) và dựng hoàn chỉnh khung CP4 (`04-team-health-growth.md`) kèm điểm cá nhân của Tâm tại `04-diem-ca-nhan.md`. Nhờ **Trịnh Gia Huy** và **Vũ Đức Anh** điền nốt điểm 1–5 cá nhân để chốt bảng trung bình, thấp–cao và chỗ lệch lớn nhất.
 
 **Điều kiện nghiệm thu CP4 của Huy:**
 
