@@ -1,17 +1,17 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
+- Tên nhóm Zenavi
+- Trưởng nhóm và tài khoản GitHub: Trịnh Gia Huy · 2A202603924 (tài khoản/link GitHub sẽ bổ sung khi có fork chung)
+- Tên dự án, mô tả ngắn và giai đoạn hiện tại: Trợ lý Zalo cho nhà xe đọc tin nhắn đặt vé/hỏi lịch, trích xuất 8 trường dữ liệu và tạo phản hồi để nhân viên xác nhận; giai đoạn thử nghiệm nhỏ có người duyệt.
 - Link repo chung của nhóm [điền]
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | Trịnh Gia Huy | 2A202603924 | Trưởng nhóm | [điền] |
-| 2 | Vũ Đức Anh | 2A202603714 | Thành viên | [điền] |
-| 3 | Nguyễn Thành Tâm | 2A202603933 | Thành viên | [điền] |
+| 1 | Trịnh Gia Huy | 2A202603924 | Trưởng nhóm, người chốt cuối | Chốt phạm vi, phụ trách CP3, nghiệm thu CP1–CP4 và nộp bài |
+| 2 | Vũ Đức Anh | 2A202603714 | Thành viên | Phụ trách CP1: stakeholder và chiến lược |
+| 3 | Nguyễn Thành Tâm | 2A202603933 | Thành viên | Phụ trách CP2: pitch + RACI; tổng hợp CP4 và rà CP3 |
 
 ## Sử dụng AI
 
@@ -19,7 +19,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| [điền] | [điền] | [điền] |
+| ChatGPT/Codex | Đọc rubric, đề xuất cấu trúc phân công tuần tự và hỗ trợ rà checklist | Trịnh Gia Huy đối chiếu nội dung với README, RUBRIC và các mẫu báo cáo; nhóm phải tự xác nhận stakeholder, số liệu và quyết định trước khi chốt |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
